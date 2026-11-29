@@ -32,11 +32,14 @@ export async function setupVite(app: Express, server: Server) {
     const url = req.originalUrl;
 
     try {
+      const templateFile = url.startsWith("/adrienfandra")
+        ? "adrienfandra.html"
+        : "index.html";
       const clientTemplate = path.resolve(
         __dirname,
         "..",
         "client",
-        "index.html",
+        templateFile,
       );
 
       // always read fresh template in dev

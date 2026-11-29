@@ -260,6 +260,7 @@ export default function StoreFront() {
   };
 
   useEffect(() => {
+    document.title = "Paket Bundling 3 E-Book Akuntansi - Adrien Fandra";
     if (!window.location.hash) {
       window.scrollTo(0, 0);
     }

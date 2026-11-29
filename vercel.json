@@ -19,6 +19,14 @@
       "destination": "/server/index.ts"
     },
     {
+      "source": "/adrienfandra",
+      "destination": "/adrienfandra.html"
+    },
+    {
+      "source": "/adrienfandra/(.*)",
+      "destination": "/adrienfandra.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

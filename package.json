@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "tsx server/local.ts",
-    "build": "vite build",
+    "build": "vite build && node -e \"const fs=require('fs'); fs.mkdirSync('dist/public/adrienfandra',{recursive:true}); fs.copyFileSync('dist/public/adrienfandra.html','dist/public/adrienfandra/index.html');\"",
     "preview": "vite preview",
     "check": "tsc"
   },
