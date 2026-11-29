@@ -57,5 +57,11 @@ export default defineConfig({
   build: {
     outDir: path.resolve(__dirname, "dist/public"),
     emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, "client/index.html"),
+        adrienfandra: path.resolve(__dirname, "client/adrienfandra.html"),
+      },
+    },
   },
 });
